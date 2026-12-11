@@ -5,7 +5,7 @@ permalink: /:basename/
 ---
 # {{ page.title }}
 
-Here you will find information about how personal data collected by e.g. the website [https://biodiversitydata.se](https://biodiversitydata.se), is being processed at the Swedish Biodiversity Data Infrastructure (SBDI) research infrastructure. SBDI complies with the General Data Protection Regulation (GDPR). SBDI is responsible for all processing of personal data in its operations. Here it is explained how your personal data is processed within SBDI
+Here you will find information about how personal data collected by e.g. the website [https://sbdi.se](https://sbdi.se), is being processed at the Swedish Biodiversity Data Infrastructure (SBDI) research infrastructure. SBDI complies with the General Data Protection Regulation (GDPR). SBDI is responsible for all processing of personal data in its operations. Here it is explained how your personal data is processed within SBDI
 
 SBDI processes personal data in accordance with Regulation (EU) 2016/679 of the European Parliament and Council, see link below.
 
@@ -71,7 +71,7 @@ You are entitled to object to SBDI’s processing of your personal data in certa
 In some cases, you may have the right to retrieve and use your personal data elsewhere, so-called right to data portability. A prerequisite for this to be possible is that we process your personal data with your consent or to fulfill an agreement with you. Data portability only applies to such personal data that you yourself have provided.
 
 ## Cookies
-When someone visits [https://biodiversitydata.se](https://biodiversitydata.se) we use a third party service, Matomo Analytics, to collect standard internet log information and details of visitor behavior patterns. We do this to find out things such as the number of visitors to the various parts of the site. This information is only processed in a way which does not identify anyone.
+When someone visits [https://sbdi.se](https://sbdi.se) we use a third party service, Matomo Analytics, to collect standard internet log information and details of visitor behavior patterns. We do this to find out things such as the number of visitors to the various parts of the site. This information is only processed in a way which does not identify anyone.
 
 ## Links
 Our site may, from time to time, contain links to and from the websites of our partners and members. If you follow a link to any of these websites, please note that these websites and any services that may be accessible through them have their own privacy policies and that we do not accept any responsibility or liability for these policies or for any personal data that may be collected through these websites or services. Please check these policies before you submit any personal data to these websites or use these services.
