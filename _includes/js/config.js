@@ -47,7 +47,6 @@ var siteConfig = {
     "DATASET",
     "COLLECTION",
     "INSTITUTION",
-    "LITERATURE",
   ],
   "dataHeader": {
     "enableApiPopup": false,
@@ -202,24 +201,5 @@ var siteConfig = {
     },
   },
   "literatureSearch": {
-    "scope": {
-      "type": "or",
-      "predicates": [
-          {
-              "type": "in",
-              "key": "countriesOfResearcher",
-              "values": [
-                  "SE"
-              ]
-          },
-          {
-              "type": "in",
-              "key": "countriesOfCoverage",
-              "values": [
-                  "SE"
-              ]
-          }
-      ]
-    }
   }
 }
